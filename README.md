@@ -54,10 +54,10 @@ This will:
 2. **Update the token in `index.html`:**
    ```javascript
    // Replace this line in index.html:
-   mapboxgl.accessToken = 'pk.eyJ1IjoieW91ci11c2VybmFtZSIsImEiOiJjbGV4YW1wbGUifQ.YOUR_ACCESS_TOKEN_HERE';
+   mapboxgl.accessToken = 'YOUR_MAPBOX_TOKEN_HERE';
    
    // With your actual token:
-   mapboxgl.accessToken = 'pk.eyJ1IjoieW91ci11c2VybmFtZSIsImEiOiJjbGV4YW1wbGUifQ.YOUR_ACTUAL_TOKEN_HERE';
+   mapboxgl.accessToken = 'pk.your-actual-token';
    ```
 
 3. **Open the visualization:**

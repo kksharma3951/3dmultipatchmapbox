@@ -220,13 +220,14 @@
         mapboxgl.accessToken = 'YOUR_MAPBOX_TOKEN_HERE';
         
         // Check if token is set
-        if (mapboxgl.accessToken === 'pk.eyJ1IjoieW91ci11c2VybmFtZSIsImEiOiJjbGV4YW1wbGUifQ.YOUR_ACCESS_TOKEN_HERE') {
+        if (mapboxgl.accessToken === 'YOUR_MAPBOX_TOKEN_HERE') {
             document.getElementById('loading').innerHTML = 
                 '<div class="error">' +
                 '<h3>Mapbox Token Required</h3>' +
                 '<p>Please replace the placeholder token in index.html with your actual Mapbox access token.</p>' +
                 '<p>Get your token from: <a href="https://account.mapbox.com/access-tokens/" target="_blank">mapbox.com/access-tokens</a></p>' +
                 '</div>';
+            throw new Error('Mapbox access token is not set in index.html');
         }
         
         // Initialize map
